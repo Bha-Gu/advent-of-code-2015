@@ -8,7 +8,7 @@ mod day4;
 // mod day8;
 mod template;
 
-use day3::{p1, p2, INPUT};
+use day4::{p1, p2, INPUT};
 
 fn main() {
     let out = p1(INPUT);
